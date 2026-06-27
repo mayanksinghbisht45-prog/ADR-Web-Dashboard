@@ -1,0 +1,3 @@
+- [DB dialect handling](db-dialect.md) — App uses PostgreSQL (not SQLite); use SQLAlchemy `extract()` not `strftime()` for date queries.
+- [Routing prefix bug](routing-prefix.md) — Do NOT set FastAPI `root_path` when routes already use explicit `/adr/` prefix.
+- [Recharts SVG colors](recharts-colors.md) — Use hardcoded hex colors in Recharts `fill`/`stroke`; CSS vars like `hsl(var(--...))` don't resolve in SVG.
